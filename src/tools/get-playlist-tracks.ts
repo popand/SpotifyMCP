@@ -36,7 +36,7 @@ export function registerGetPlaylistTracks(server: McpServer, client: SpotifyClie
     async ({ playlist_id, limit, offset }) => {
       try {
         const data = await client.request<SpotifyPagingObject<SpotifyPlaylistTrack>>(
-          `/v1/playlists/${playlist_id}/tracks`,
+          `/v1/playlists/${playlist_id}/items`,
           {
             params: {
               limit,

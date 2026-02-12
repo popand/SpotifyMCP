@@ -20,7 +20,7 @@ export function registerRemoveTracksFromPlaylist(server: McpServer, client: Spot
     async ({ playlist_id, track_uris }) => {
       try {
         const result = await client.request<RemoveTracksResponse>(
-          `/v1/playlists/${playlist_id}/tracks`,
+          `/v1/playlists/${playlist_id}/items`,
           {
             method: "DELETE",
             body: {

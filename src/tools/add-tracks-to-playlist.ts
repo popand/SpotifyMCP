@@ -30,7 +30,7 @@ export function registerAddTracksToPlaylist(server: McpServer, client: SpotifyCl
         }
 
         const result = await client.request<AddTracksResponse>(
-          `/v1/playlists/${playlist_id}/tracks`,
+          `/v1/playlists/${playlist_id}/items`,
           {
             method: "POST",
             body,
